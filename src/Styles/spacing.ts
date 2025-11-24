@@ -1,0 +1,26 @@
+export const Spacing = {
+  space0: 0,
+  space12: 1,
+  space25: 2,
+  space50: 4,
+  space75: 6,
+  space100: 8,
+  space150: 12,
+  space200: 16,
+  space250: 20,
+  space300: 24,
+  space350: 28,
+  space400: 32,
+  space500: 40,
+  space600: 48,
+  space700: 56,
+  space800: 64,
+  space900: 72,
+  space1000: 80,
+  space1100: 88,
+  space1200: 96,
+  space1400: 112,
+  space1600: 128,
+} as const;
+
+export type SpacingKey = keyof typeof Spacing;

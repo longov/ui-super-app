@@ -1,0 +1,25 @@
+enum EFontSize {
+  font_size_100 = 8,
+  font_size_125 = 10,
+  font_size_150 = 12,
+  font_size_162 = 13,
+  font_size_175 = 14,
+  font_size_187 = 15,
+  font_size_200 = 16,
+  font_size_225 = 18,
+  font_size_250 = 20,
+  font_size_275 = 22,
+  font_size_300 = 24,
+  font_size_350 = 26,
+  font_size_400 = 32,
+  font_size_450 = 36,
+  font_size_500 = 40,
+  font_size_550 = 44,
+  font_size_600 = 48,
+  font_size_700 = 52,
+  font_size_800 = 64,
+  font_size_900 = 72,
+  font_size_1000 = 80,
+}
+
+export default EFontSize;
